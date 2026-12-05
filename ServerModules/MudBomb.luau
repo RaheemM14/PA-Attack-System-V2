@@ -1,0 +1,49 @@
+-- SETTINGS
+local size = Vector3.new(8,8,8) 
+local color = BrickColor.new("Brown") 
+local material = "Slate"
+local transparency = 0
+local lifetime = 7
+
+
+
+
+
+local helperFuncs = require(script.Parent.Parent.SubOperations.HelperFuncs)
+local templates = require(script.Parent.Parent.SubOperations.AttackTemplates)
+
+-- SCRIPT
+function Use(player, foo, velocity)
+
+	local damage = helperFuncs.CritDamage(65)
+
+	-- Properties setup
+	local properties = {
+		Size = size,
+		BrickColor = color,
+		Transparency = transparency,
+		Material = material,
+		CFrame = player.Character.Torso.CFrame * CFrame.new(0, 0, -7)
+	}
+	local particlesProperties = { -- replacement for smoke
+		Texture = "rbxassetid://254959503",
+		Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 1), NumberSequenceKeypoint.new(0.1, 0.3), NumberSequenceKeypoint.new(1, 1)}),
+		Size = NumberSequence.new(10),
+		Rate = 5,
+		Speed = NumberRange.new(1),
+		Color = ColorSequence.new(Color3.new(121/255, 68/255, 22/255))
+	}
+	
+	
+	local onHit = function(hit)
+		local hitPos = hit:IsA("Player") and hit.Character.Torso.Position or hit.Torso.Position
+		
+		helperFuncs.Explosion(hitPos)
+	end
+
+
+	templates.SingleProjectile(player, properties, velocity, lifetime, damage, onHit)
+
+end
+
+return Use
