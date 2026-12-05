@@ -5,7 +5,7 @@ PA ASV2 is a module used for modding the Roblox game Pokemon Advanced. The main 
 # Background
 Pokemon Advanced Attack System V2 (PA ASV2) is a module that provides template for making attacks in the Roblox game Pokemon Advanced, which has a large modding scene. (Pokemon Advanced isn't made by me, but I am in the community.) Most attacks are functionally very similar, but the scripts are copy-pasted and difficult to read. My module provides templates for making new moves that adhere to the classic PA style, rewrites and optimizes all existing 173 moves, and also provides helper functions that aid in making custom moves (with a few custom move examples).
 
-I created PA ASV2 in late 2023. It took me roughly 15 hours, since it was the first major module project I made (and also I had to rewrite 173 scripts).
+I created PA ASV2 in late 2023. It took me roughly 20 hours, since it was the first major module project I made (and also I had to rewrite 173 scripts).
 
 
 # Contents
