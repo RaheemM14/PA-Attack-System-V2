@@ -19,6 +19,8 @@ ClientModules - The client modules for the new custom moves.
 
 VanillaServerModules - The old server modules for existing moves. These are not actually used, but they are necessary to automate the installation process, identifying whether any moves have been changed by comparing their script.source properties.
 
+screenshots - The images used at the bottom of this README.
+
 
 # PA Attack System V2 Documentation/Information
 
@@ -532,3 +534,25 @@ local allTheMoves = {
     "ZenHeadbutt"
 }
 ```
+
+Attached:
+Moonblast Script (60 -> 45 lines)
+![Moonblast](screenshots/Moonblast.png)
+Autotomize Script (53 -> 37 lines)
+![Autotomize](screenshots/Autotomize.png)
+FakeOut Script (114 -> 52 lines)
+![FakeOut](screenshots/FakeOut.png)
+Psywave Script (131 -> 32 lines) (also added effect)
+![Psywave](screenshots/Psywave.png)
+HyperBeam Script (64 -> 46 lines)
+![HyperBeam](screenshots/HyperBeam.png)
+Earthquake Script (131 -> 31 lines)
+![Earthquake](screenshots/Earthquake.png)
+PhantomForce Script
+![Earthquake](screenshots/Earthquake.png)
+PopulationBomb in-game
+![PopulationBomb in-game](screenshots/popbombingame.png)
+PhantomForce in-game
+![PhantomForce in-game](screenshots/phantomforceingame.png)
+ShadowBall Particles in-game
+![ShadowBall Particles in-game](screenshots/willoingame.png)
