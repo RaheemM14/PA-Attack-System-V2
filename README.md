@@ -255,18 +255,20 @@ That's the hard part done!
 Part 3:
 You can now run the following code in the command line to implement the system
     easily. (The code is a bit further down. It's not up here.)
+
 Basically, it will iterate through all ServerModules in your game and check:
 
+
 1: Is the move in ASV2?
-    If no: Move it into a folder for safekeeping. (You, as the developer, can
+- If no: Move it into a folder for safekeeping. (You, as the developer, can
         then check each of them and decide what you want to do with them.) (For
         example, if you have LusterPurge in your game, it will go here.)
-    If yes: Ask question 2.
+- If yes: Ask question 2.
 
 2: Are the contents of the move's script different from the vanilla code?
-    If no: Move it into a folder for safekeeping. (For example, if you have
+- If no: Move it into a folder for safekeeping. (For example, if you have
         reworked WaterPulse in your game, it will go here.)
-    If yes: Move it into a folder marked for deletion. You should probably get
+- If yes: Move it into a folder marked for deletion. You should probably get
         rid of this folder, because ASV2 just has a better version of it.
 
 After both of those steps are complete, the contents of ASV2 ServerModules are
@@ -330,12 +332,13 @@ After all of that, everything should be implemented properly! Congratulations!
 
 
 --------------------------------------------------------------------------------
-CHAPTER 3
-Chapter 3: Closing Thoughts and Reminders
+CHAPTER 3: Closing Thoughts and Reminders
 --------------------------------------------------------------------------------
 
 Remember to check other moves whenever you aren't sure of something.
+
 Basically, just use them as templates.
+
 Additionally, surrounding particleProperties and lightProperties with brackets
     like {} is usually a good plan of action, as most functions accept those
     arguments in that manner.
