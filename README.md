@@ -65,8 +65,7 @@ Chapter 3: Closing Thoughts and Reminders
 
 
 --------------------------------------------------------------------------------
-CHAPTER 1
-Chapter 1: What is PA ASV2?
+CHAPTER 1: What is PA ASV2?
 --------------------------------------------------------------------------------
 
 
@@ -92,31 +91,31 @@ Basically, just follow the instructions, run the code, and it will sort
 
 Some moves have been changed (NOT 1:1 recreations)! Here they are:
 
-Confusion, FutureSight, HealPulse, Hypnosis, Moonlight, Present, Psychic,
+- Confusion, FutureSight, HealPulse, Hypnosis, Moonlight, Present, Psychic,
     Recover, Spore, WaterPulse, WaterShuriken - Sparkles particle changed
     (not Synthesis and Wish tho)
-Curse, FrostBreath, LavaPlume, MistBall, MudBomb, PoisonSting, SheerCold,
+- Curse, FrostBreath, LavaPlume, MistBall, MudBomb, PoisonSting, SheerCold,
     SludgeBomb, Venoshock, WaterPulse, Whirlpool - Smoke particle changed
-MagmaStorm, ShadowBall, Will-O-Wisp - Fire particle changed
+- MagmaStorm, ShadowBall, Will-O-Wisp - Fire particle changed
 
-EchoedVoice -               Visual hitbox is more representative
-Ingrain -                   Less janky
-RockThrow, Smog, WaterGun - Now properly has a random size
+- EchoedVoice -               Visual hitbox is more representative
+- Ingrain -                   Less janky
+- RockThrow, Smog, WaterGun - Now properly has a random size
     (not TBolt or Thunder tho)
-JumpKick -                  Now mechanically consistent with HighJumpKick
+- JumpKick -                  Now mechanically consistent with HighJumpKick
 
-Avalanche, RockSlide - 5 DMG per hit ---> 10 DMG per hit
-NightShade -           Now deals damage equal to user's level
-Psywave -              Now deals a random number of damage (50%-150% of level)
-Swift -                10% Crit ---> 40% Crit
-SonicBoom -            10% Crit ---> 40% Crit; Now explodes on hit
-LeechSeed -            Now drains +3 HP per hit
-Present -              Increased chance for "stronger" presents
-Curse -                50% Max HP Loss ---> 20% Max HP Loss
-SandAttack -           Gives +40 BaseSpeed for 3 seconds
-Self-Destruct -        The user survives on 1 HP
-ShellSmash -           +11 BaseSpeed and +11 WS ---> +20 BaseSpeed and +5 WS
-WaterShuriken -        Turns into a 75 DMG barrage when used as Ash-Greninja
+- Avalanche, RockSlide - 5 DMG per hit ---> 10 DMG per hit
+- NightShade -           Now deals damage equal to user's level
+- Psywave -              Now deals a random number of damage (50%-150% of level)
+- Swift -                10% Crit ---> 40% Crit
+- SonicBoom -            10% Crit ---> 40% Crit; Now explodes on hit
+- LeechSeed -            Now drains +3 HP per hit
+- Present -              Increased chance for "stronger" presents
+- Curse -                50% Max HP Loss ---> 20% Max HP Loss
+- SandAttack -           Gives +40 BaseSpeed for 3 seconds
+- Self-Destruct -        The user survives on 1 HP
+- ShellSmash -           +11 BaseSpeed and +11 WS ---> +20 BaseSpeed and +5 WS
+- WaterShuriken -        Turns into a 75 DMG barrage when used as Ash-Greninja
 
 WATERSHURIKEN ONE IS VERY COOL!!! YOU CAN USE THIS FOR YOUR OWN MOVES EASILY!
 
@@ -125,34 +124,29 @@ WATERSHURIKEN ONE IS VERY COOL!!! YOU CAN USE THIS FOR YOUR OWN MOVES EASILY!
 
 These moves were added:
 
-LovelyKiss - A non-damaging melee that stuns for 5s
-WaterSpout - An AoE that deals the user's HP as a percentage multiplied by 150
-Rest - Stuns for 10s, heals 100% of the user's HP
-Explosion - 50 range 250 DMG AoE, but the user lives on 1 HP and stunned 10s
-PhantomForce - Invisible (but not invincible) for 2s, then shockwave
-Dig - Semi-invisible and invincible for 2s, then melee
-PopulationBomb - Melee that bombards the target (landing earlier = more hits)
+- LovelyKiss - A non-damaging melee that stuns for 5s
+- WaterSpout - An AoE that deals the user's HP as a percentage multiplied by 150
+- Rest - Stuns for 10s, heals 100% of the user's HP
+- Explosion - 50 range 250 DMG AoE, but the user lives on 1 HP and stunned 10s
+- PhantomForce - Invisible (but not invincible) for 2s, then shockwave
+- Dig - Semi-invisible and invincible for 2s, then melee
+- PopulationBomb - Melee that bombards the target (landing earlier = more hits)
 
 
 
 
 Crit Rate Guide:
 
-Every AoE (Blizzard, Boomburst, BugBuzz, DarkPulse, Discharge, Earthquake,
+- Every AoE (Blizzard, Boomburst, BugBuzz, DarkPulse, Discharge, Earthquake,
     EchoedVoice, HyperVoice, NightShade, PowderSnow, Psywave, Self-Destruct,
     MagmaStorm, WaterSpout (NEW), Explosion (NEW)), FrostBreath, Absorb,
     MegaDrain, GigaDrain -     0% Crit
-All Other Damaging Moves -     10% Crit
-BulletSeed, PinMissile -       10% Crit, but rolls crit outside of the loop
-MuddyWater -                   11.111% Crit
-Avalanche -                    20% Crit
-AirCutter, AirSlash -          22.222% Crit
-SonicBoom (NEW), Swift (NEW) - 40% Crit
-
-
-
-
-I worked very hard to create this for people to use. Thank you for using it!
+- All Other Damaging Moves -     10% Crit
+- BulletSeed, PinMissile -       10% Crit, but rolls crit outside of the loop
+- MuddyWater -                   11.111% Crit
+- Avalanche -                    20% Crit
+- AirCutter, AirSlash -          22.222% Crit
+- SonicBoom (NEW), Swift (NEW) - 40% Crit
 
 
 
@@ -175,15 +169,18 @@ I worked very hard to create this for people to use. Thank you for using it!
 
 
 --------------------------------------------------------------------------------
-CHAPTER 2
-Chapter 2: Implementing PA ASV2
+CHAPTER 2: Implementing PA ASV2
 --------------------------------------------------------------------------------
 
 Part 1:
+
 First, import the rbxm file of ASV2 (right click, then press Insert From File)
     into game > StarterGui > SkillsGui > WeaponsController.
+
 This is just to make sure the next few steps go smoothly.
+
 Once you've done that:
+
 1. Take the contents of the ClientModules and move it into the ClientModules
     folder of your game. (This just makes sure you can use the new moves.)
 2. Drag the SubOperations folder and have it parented directly to the
@@ -196,9 +193,10 @@ Once you've done that:
 
 
 Part 2:
+
 Next, go to ServerScriptService > WeaponHandler and write this code under
     the part where it clones everything (this is Line 4 for me):
-
+```
 game.StarterGui.SkillsGui.WeaponsController.SubOperations:Clone().Parent = script
 local loadedAttacks = {}
 
@@ -215,13 +213,12 @@ function OnClientConnection(...)
         loadedAttacks[args[3]](args[1], nil, args[4], args[5])
     end
 end
-
+```
 
 
 Alternatively, simply paste this code into WeaponHandler, replacing everything
     that's already there.
---------------------------------------------------------------------------------
-
+```
 local func = game:GetService("ReplicatedStorage"):WaitForChild("WEAPONFUNCTION")
 
 game.StarterGui.SkillsGui.WeaponsController.ServerModules:Clone().Parent = script
@@ -245,8 +242,7 @@ end
 function func.OnServerInvoke(...)
 	return OnClientConnection(...)
 end
-
---------------------------------------------------------------------------------
+```
 
 
 
@@ -279,8 +275,7 @@ After both of those steps are complete, the contents of ASV2 ServerModules are
 
 
 Here is the code.
---------------------------------------------------------------------------------
-
+```
 local newMoves = game.StarterGui.SkillsGui.WeaponsController.ASV2.ServerModules
 local vanillaExamples = game.StarterGui.SkillsGui.WeaponsController.ASV2.VanillaServerModules
 local inGameMoves = game.StarterGui.SkillsGui.WeaponsController.ServerModules
@@ -312,9 +307,7 @@ for i, newMove in pairs(newMoves:GetChildren()) do
 end
 
 print("All done!!!")
-
---------------------------------------------------------------------------------
-
+```
 After all of that, everything should be implemented properly! Congratulations!
 
 
@@ -352,7 +345,7 @@ Additionally, surrounding particleProperties and lightProperties with brackets
 
 Here is a list of all of the moves contained!
 
-
+```
 local allTheMoves = {
     "WaterSpout",
     "LovelyKiss",
@@ -536,3 +529,4 @@ local allTheMoves = {
     "ZapCannon",
     "ZenHeadbutt"
 }
+```
