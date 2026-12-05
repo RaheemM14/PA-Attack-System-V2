@@ -9,11 +9,15 @@ I created PA ASV2 in late 2023. It took me roughly 15 hours, since it was the fi
 
 
 # Contents
+PA_Attack_System_V2.rbxm - The RBXM file that is necessary for installation. This contains all of the folders and scripts and such, so the other items are simply there for ease of reading.
+
 SubOperations - Contains HelperFuncs and AttackTemplates, which allow writing of code easier. These are heavily documented and the main scripts offered by this project.
+
 ServerModules - The server modules for existing moves that have been reworked, and the new custom moves. These are the actual ASV2 move scripts.
+
 ClientModules - The client modules for the new custom moves.
+
 VanillaServerModules - The old server modules for existing moves. These are not actually used, but they are necessary to automate the installation process, identifying whether any moves have been changed by comparing their script.source properties.
-PA_Attack_System_V2.rbxm - The RBXM file that is necessary for installation.
 
 
 # PA Attack System V2 Documentation/Information
