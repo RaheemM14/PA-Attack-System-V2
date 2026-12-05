@@ -535,24 +535,33 @@ local allTheMoves = {
 }
 ```
 
-Attached:
-Moonblast Script (60 -> 45 lines)
-![Moonblast](screenshots/Moonblast.png)
-Autotomize Script (53 -> 37 lines)
-![Autotomize](screenshots/Autotomize.png)
-FakeOut Script (114 -> 52 lines)
-![FakeOut](screenshots/FakeOut.png)
-Psywave Script (131 -> 32 lines) (also added effect)
-![Psywave](screenshots/Psywave.png)
-HyperBeam Script (64 -> 46 lines)
-![HyperBeam](screenshots/HyperBeam.png)
-Earthquake Script (131 -> 31 lines)
-![Earthquake](screenshots/Earthquake.png)
-PhantomForce Script
-![Earthquake](screenshots/Earthquake.png)
-PopulationBomb in-game
-![PopulationBomb in-game](screenshots/popbombingame.png)
-PhantomForce in-game
-![PhantomForce in-game](screenshots/phantomforceingame.png)
-ShadowBall Particles in-game
-![ShadowBall Particles in-game](screenshots/willoingame.png)
+### Moonblast Script (60 -> 45 lines)
+<img src="screenshots/Moonblast.png" alt="Moonblast" width="650">
+
+### Autotomize Script (53 -> 37 lines)
+<img src="screenshots/Autotomize.png" alt="Autotomize" width="650">
+
+### FakeOut Script (114 -> 52 lines)
+<img src="screenshots/FakeOut.png" alt="FakeOut" width="650">
+
+### Psywave Script (131 -> 32 lines) *(also added effect)*
+<img src="screenshots/Psywave.png" alt="Psywave" width="650">
+
+### HyperBeam Script (64 -> 46 lines)
+<img src="screenshots/HyperBeam.png" alt="HyperBeam" width="650">
+
+### Earthquake Script (131 -> 31 lines)
+<img src="screenshots/Earthquake.png" alt="Earthquake" width="650">
+
+### PhantomForce Script
+<img src="screenshots/PhantomForce.png" alt="PhantomForce" width="650">
+
+### PopulationBomb in-game
+<img src="screenshots/popbombingame.png" alt="PopulationBomb in-game" width="650">
+
+### PhantomForce in-game
+<img src="screenshots/phantomforceingame.png" alt="PhantomForce in-game" width="650">
+
+### ShadowBall Particles in-game
+<img src="screenshots/willoingame.png" alt="ShadowBall Particles in-game" width="650">
+
