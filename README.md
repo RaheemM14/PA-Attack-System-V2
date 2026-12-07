@@ -200,9 +200,11 @@ Next, go to ServerScriptService > WeaponHandler and write this code under
 ```
 game.StarterGui.SkillsGui.WeaponsController.SubOperations:Clone().Parent = script
 local loadedAttacks = {}
+```
 
 Then, change the OnClientConnection function to say this:
 
+```
 function OnClientConnection(...)
     local args = {...}
     if args[2] == "RunWeapon" then
